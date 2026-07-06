@@ -35,6 +35,7 @@ const translations: Record<string, Record<string, string>> = {
     "footer.pages": "Halaman Lain",
     "footer.contact": "Kontak",
     "footer.rights": "Hak cipta dilindungi undang-undang.",
+    "footer.created_by": "Dibuat oleh",
     "nav.projects": "Proyek",
   },
   en: {
@@ -59,6 +60,7 @@ const translations: Record<string, Record<string, string>> = {
     "footer.pages": "Other Pages",
     "footer.contact": "Contact",
     "footer.rights": "All rights reserved.",
+    "footer.created_by": "Created by",
     "nav.projects": "Projects",
   },
 };
@@ -490,8 +492,23 @@ function SiteFooter() {
           </div>
         </div>
       </div>
-      <div className="relative border-t border-white/10 px-4 py-5 text-center text-xs text-gray-400">
-        © {new Date().getFullYear()} Global Inti Sekawan. {t("footer.rights", "All rights reserved.")}
+      <div className="relative border-t border-white/10 px-4 py-5 text-xs text-gray-400">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+          <span>
+            © {new Date().getFullYear()} Global Inti Sekawan. {t("footer.rights", "All rights reserved.")}
+          </span>
+          <span className="text-gray-500">
+            {t("footer.created_by", "Dibuat oleh")}{" "}
+            <a
+              href="https://codeverta.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-fern hover:text-[#6FAE85] font-semibold transition-colors"
+            >
+              codeverta.com
+            </a>
+          </span>
+        </div>
       </div>
     </footer>
   );
