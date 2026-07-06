@@ -1,0 +1,41 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Our Services",
+    "csr": "CSR",
+    "magang": "Internship",
+    "blog": "Blog",
+    "contact": "Contact Us",
+    "address": "Gg. Melati II No.6, Bedreg Maguwoharjo",
+    "phone": "(+62) 81 3286 33375",
+    "hours": "Open: Mon-Fri 09:00 – 17:00",
+    "all_services": "See All Services"
+  },
+  "about": {
+    "badge": "Company Profile",
+    "headline": "Trusted partner in spatial & environmental analysis",
+    "whoWeAreTitle": "Who We Are",
+    "whoWeAreP1": "Global Inti Sekawan is a consulting firm based in Yogyakarta specializing in survey mapping, geographic information system (GIS) analysis, and environmental consultancy to support better regional planning.",
+    "whoWeAreP2": "We combine mapping technology, remote sensing, UAV, and environmental assessments to help government and private sectors make precise spatial data-driven decisions.",
+    "statProjects": "Total Projects",
+    "statProvinces": "Provinces",
+    "statPartners": "Partner Projects",
+    "visionTitle": "Our Vision",
+    "visionDesc": "To become a trusted mapping and environmental consultant in providing quality spatial information for harmonious and sustainable regional development.",
+    "missionTitle": "Our Mission",
+    "mission1": "Provide accurate spatial data that is easy to use.",
+    "mission2": "Develop evidence-based environmental assessments.",
+    "mission3": "Accompany clients from survey, analysis, to recommendations.",
+    "valuesTitle": "Our Values",
+    "valueAccurate": "Accurate",
+    "valueAccurateDesc": "Maintain precision in spatial data, field surveys, and technical analysis.",
+    "valueCollaborative": "Collaborative",
+    "valueCollaborativeDesc": "Work as a team with clients, partners, and stakeholders.",
+    "valueResponsible": "Responsible",
+    "valueResponsibleDesc": "Produce technically accountable recommendations.",
+    "ctaTitle": "Ready to start your mapping project?",
+    "ctaDesc": "Discuss your GIS, land survey, UAV, or environmental study needs with the Global Inti Sekawan team.",
+    "ctaButton": "Start Consultation"
+  }
+}

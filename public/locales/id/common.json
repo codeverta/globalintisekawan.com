@@ -1,0 +1,41 @@
+{
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang Kami",
+    "services": "Layanan Kami",
+    "csr": "CSR",
+    "magang": "Magang",
+    "blog": "Blog",
+    "contact": "Hubungi Kami",
+    "address": "Gg. Melati II No.6, Bedreg Maguwoharjo",
+    "phone": "(+62) 81 3286 33375",
+    "hours": "Buka: Sen-Jum 09:00 – 17:00",
+    "all_services": "Lihat Semua Layanan"
+  },
+  "about": {
+    "badge": "Profil Perusahaan",
+    "headline": "Mitra terpercaya dalam analisis ruang & lingkungan",
+    "whoWeAreTitle": "Siapa Kami?",
+    "whoWeAreP1": "Global Inti Sekawan adalah perusahaan konsultan berbasis di Yogyakarta yang berfokus pada penyediaan jasa survei pemetaan, analisis sistem informasi geografis (SIG), dan konsultansi lingkungan hidup untuk mendukung perencanaan wilayah yang lebih baik.",
+    "whoWeAreP2": "Kami memadukan teknologi pemetaan, penginderaan jauh, UAV, dan kajian lingkungan untuk membantu pemerintah maupun swasta mengambil keputusan berbasis data spasial yang presisi.",
+    "statProjects": "Total Proyek",
+    "statProvinces": "Provinsi",
+    "statPartners": "Proyek Mitra",
+    "visionTitle": "Visi Kami",
+    "visionDesc": "Menjadi konsultan pemetaan dan lingkungan yang dipercaya dalam menyediakan informasi spasial berkualitas untuk pembangunan wilayah yang harmonis dan berkelanjutan.",
+    "missionTitle": "Misi Kami",
+    "mission1": "Menyediakan data spasial yang akurat dan mudah digunakan.",
+    "mission2": "Mengembangkan kajian lingkungan berbasis bukti lapangan.",
+    "mission3": "Mendampingi klien dari survei, analisis, hingga rekomendasi.",
+    "valuesTitle": "Nilai-Nilai Kami",
+    "valueAccurate": "Akurat",
+    "valueAccurateDesc": "Menjaga ketelitian data spasial, survei lapangan, dan analisis teknis.",
+    "valueCollaborative": "Kolaboratif",
+    "valueCollaborativeDesc": "Bekerja sebagai sekawan bersama klien, mitra, dan pemangku kepentingan.",
+    "valueResponsible": "Bertanggung Jawab",
+    "valueResponsibleDesc": "Menghasilkan rekomendasi yang dapat dipertanggungjawabkan secara teknis.",
+    "ctaTitle": "Siap memulai proyek pemetaan?",
+    "ctaDesc": "Diskusikan kebutuhan GIS, survei lahan, UAV, atau kajian lingkungan Anda bersama tim Global Inti Sekawan.",
+    "ctaButton": "Mulai Konsultasi"
+  }
+}

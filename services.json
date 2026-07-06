@@ -1,0 +1,388 @@
+{
+  "services": [
+    {
+      "id": "sistem-informasi-geografi",
+      "price": "Konsultasi sesuai kebutuhan proyek",
+      "backgroundImage": "/assets/sisteminformasigeografi.jpg",
+      "navigationData": {
+        "links": ["Home", "Layanan", "Sistem Informasi Geografi"]
+      },
+      "heroData": {
+        "title": "Sistem Informasi Geografi",
+        "subtitle": "Solusi integrasi data spasial untuk perencanaan wilayah dan pengambilan keputusan yang akurat. Kami membangun basis data geospasial, peta tematik, WEB-GIS, dan sistem informasi tata ruang yang siap digunakan lintas tim.",
+        "features": [
+          "Geospatial Database",
+          "Sistem Informasi Tata Ruang",
+          "WEB-GIS",
+          "GIS Mapping"
+        ],
+        "promo": "Diskusikan kebutuhan data spasial, analisis wilayah, atau platform WEB-GIS Anda bersama tim kami.",
+        "bestseller": {
+          "label": "GIS Mapping",
+          "reviews": "Portofolio proyek lintas daerah"
+        }
+      },
+      "pengantarData": {
+        "title": "Key Facts: Sistem Informasi Geografi",
+        "description": "Global Inti Sekawan membantu instansi pemerintah, swasta, dan mitra pembangunan mengolah data spasial menjadi informasi yang mudah dibaca, akurat, dan dapat dipertanggungjawabkan untuk perencanaan wilayah.",
+        "facts": [
+          {
+            "title": "Lingkup pekerjaan",
+            "description": "Geospatial database, sistem informasi tata ruang, WEB-GIS, digitasi, analisis spasial, dan penyajian peta tematik."
+          },
+          {
+            "title": "Output utama",
+            "description": "Dataset spasial terstruktur, peta analisis, dashboard WEB-GIS, layout peta siap cetak, dan dokumentasi teknis."
+          },
+          {
+            "title": "Pendekatan",
+            "description": "Pengumpulan data, validasi, standardisasi atribut, analisis spasial, visualisasi, dan pendampingan penggunaan hasil."
+          }
+        ],
+        "strengths": [
+          {
+            "title": "Data Terintegrasi",
+            "description": "Menggabungkan data survei, citra, batas administrasi, dan data sektoral dalam struktur geospasial yang rapi."
+          },
+          {
+            "title": "Analisis Akurat",
+            "description": "Mendukung keputusan berbasis ruang dengan metodologi pemetaan dan analisis yang jelas."
+          },
+          {
+            "title": "Siap Operasional",
+            "description": "Hasil dapat digunakan untuk perencanaan, pelaporan, presentasi, maupun sistem WEB-GIS."
+          }
+        ]
+      }
+    },
+    {
+      "id": "uav-dan-foto-udara",
+      "price": "Konsultasi sesuai area survei",
+      "backgroundImage": "/assets/uavdanfotoudara.jpg",
+      "navigationData": {
+        "links": ["Home", "Layanan", "UAV & Foto Udara"]
+      },
+      "heroData": {
+        "title": "UAV dan Foto Udara",
+        "subtitle": "Layanan foto udara, thematic aerial mapping, videografi udara, dan UAV untuk survei lahan dengan hasil visual presisi tinggi untuk kebutuhan teknis maupun komunikasi proyek.",
+        "features": [
+          "Thematic Aerial Mapping",
+          "Videografi Udara",
+          "UAV untuk survei lahan"
+        ],
+        "promo": "Cocok untuk pemetaan cepat, dokumentasi proyek, analisis tutupan lahan, dan presentasi wilayah.",
+        "bestseller": {
+          "label": "UAV Survey",
+          "reviews": "Foto udara presisi"
+        }
+      },
+      "pengantarData": {
+        "title": "Key Facts: UAV & Foto Udara",
+        "description": "Teknologi UAV memungkinkan pemetaan wilayah dilakukan lebih cepat, detail, dan efisien, terutama untuk area yang membutuhkan visual aktual dan data spasial resolusi tinggi.",
+        "facts": [
+          {
+            "title": "Lingkup pekerjaan",
+            "description": "Akuisisi foto udara, pemetaan tematik, orthomosaic, dokumentasi video, dan pemetaan kondisi lahan."
+          },
+          {
+            "title": "Output utama",
+            "description": "Foto udara, video aerial, peta orthomosaic, model permukaan, dan visual interpretasi area."
+          },
+          {
+            "title": "Kegunaan",
+            "description": "Mendukung survei awal, perencanaan kawasan, monitoring proyek, kajian lingkungan, dan dokumentasi pembangunan."
+          }
+        ],
+        "strengths": [
+          {
+            "title": "Cepat dan Efisien",
+            "description": "Mengurangi waktu akuisisi data lapangan untuk area luas."
+          },
+          {
+            "title": "Detail Visual Tinggi",
+            "description": "Citra resolusi tinggi membantu identifikasi kondisi wilayah secara lebih jelas."
+          },
+          {
+            "title": "Siap Analisis",
+            "description": "Data dapat diolah lebih lanjut untuk GIS, topografi, dan pemetaan tematik."
+          }
+        ]
+      }
+    },
+    {
+      "id": "pelatihan",
+      "price": "Konsultasi sesuai paket pelatihan",
+      "backgroundImage": "/assets/pelatihan.jpg",
+      "navigationData": {
+        "links": ["Home", "Layanan", "Pelatihan"]
+      },
+      "heroData": {
+        "title": "Pelatihan",
+        "subtitle": "Program peningkatan kapasitas teknis dalam bidang GIS, penginderaan jauh, survei topografi, serta kajian lingkungan strategis untuk instansi pemerintah dan swasta.",
+        "features": [
+          "Pelatihan GIS",
+          "Pelatihan Penginderaan Jauh",
+          "Pelatihan Detail Survei Topografi",
+          "Pelatihan KLHS RPJMD/RTRW/RDTR/RTR"
+        ],
+        "promo": "Materi interaktif berbasis kasus nyata di lapangan dibimbing langsung oleh instruktur berpengalaman.",
+        "bestseller": {
+          "label": "Pelatihan",
+          "reviews": "Instruktur ahli & praktisi"
+        }
+      },
+      "pengantarData": {
+        "title": "Key Facts: Pelatihan Profesional",
+        "description": "Kami menyediakan program pelatihan geospasial dan kajian lingkungan yang komprehensif untuk meningkatkan kapasitas keahlian teknis peserta.",
+        "facts": [
+          {
+            "title": "Lingkup program",
+            "description": "Pelatihan GIS dasar & lanjut, penginderaan jauh, survei topografi, dan KLHS tata ruang."
+          },
+          {
+            "title": "Output utama",
+            "description": "Sertifikat pelatihan, modul materi komprehensif, dataset latihan, dan kemampuan praktis."
+          },
+          {
+            "title": "Pendekatan",
+            "description": "Pembelajaran interaktif berbasis studi kasus riil dan praktik langsung dengan software standar industri."
+          }
+        ],
+        "strengths": [
+          {
+            "title": "Instruktur Berpengalaman",
+            "description": "Diajar langsung oleh praktisi aktif di bidang pemetaan, lingkungan, dan tata ruang."
+          },
+          {
+            "title": "Kurikulum Terapan",
+            "description": "Materi dirancang agar langsung dapat diterapkan dalam pekerjaan nyata sehari-hari."
+          },
+          {
+            "title": "Fasilitas & Pendampingan",
+            "description": "Dukungan penuh selama kelas berlangsung dan konsultasi setelah program selesai."
+          }
+        ]
+      }
+    },
+    {
+      "id": "kajian-lingkungan-hidup",
+      "price": "Konsultasi sesuai kebutuhan kajian",
+      "backgroundImage": "/assets/kajianlingkunganhidup.jpeg",
+      "navigationData": {
+        "links": ["Home", "Layanan", "Kajian Lingkungan Hidup"]
+      },
+      "heroData": {
+        "title": "Kajian Lingkungan Hidup",
+        "subtitle": "Analisis dampak lingkungan, kajian kelayakan, UKL/UPL, IKPLHD atau SLHD, IKLH, dan kajian risiko bencana untuk mendukung pembangunan berkelanjutan.",
+        "features": [
+          "Kajian Kelayakan Lingkungan",
+          "UKL/UPL",
+          "IKPLHD atau SLHD",
+          "IKLH",
+          "Kajian Risiko Bencana"
+        ],
+        "promo": "Kami membantu menyiapkan kajian lingkungan yang teknis, kontekstual, dan mudah ditindaklanjuti.",
+        "bestseller": {
+          "label": "Lingkungan",
+          "reviews": "Kajian berbasis data"
+        }
+      },
+      "pengantarData": {
+        "title": "Key Facts: Kajian Lingkungan Hidup",
+        "description": "Setiap kajian disusun dengan menggabungkan data spasial, kondisi lapangan, dan analisis lingkungan agar rekomendasi pembangunan lebih bertanggung jawab.",
+        "facts": [
+          {
+            "title": "Lingkup pekerjaan",
+            "description": "Kajian kelayakan lingkungan, UKL/UPL, IKPLHD atau SLHD, IKLH, konservasi, serta kajian risiko bencana."
+          },
+          {
+            "title": "Output utama",
+            "description": "Laporan teknis, peta tematik pendukung, matriks isu strategis, analisis risiko, dan rekomendasi pengelolaan."
+          },
+          {
+            "title": "Nilai tambah",
+            "description": "Pendekatan berbasis spasial membantu menghubungkan isu lingkungan dengan konteks wilayah secara lebih presisi."
+          }
+        ],
+        "strengths": [
+          {
+            "title": "Berbasis Lapangan",
+            "description": "Kajian tidak hanya administratif, tetapi memperhatikan kondisi fisik, sosial, dan ekologis wilayah."
+          },
+          {
+            "title": "Ramah Kebijakan",
+            "description": "Laporan disusun agar mudah dipakai dalam forum teknis, perencanaan, dan pengambilan keputusan."
+          },
+          {
+            "title": "Spasial dan Terukur",
+            "description": "Peta dan analisis GIS memperkuat argumentasi setiap temuan."
+          }
+        ]
+      }
+    },
+    {
+      "id": "perencanaan-pembangunan-wilayah",
+      "price": "Konsultasi sesuai kompleksitas wilayah",
+      "backgroundImage": "/assets/perencanaanpembangunanwilayah.jpg",
+      "navigationData": {
+        "links": ["Home", "Layanan", "Perencanaan Pembangunan Wilayah"]
+      },
+      "heroData": {
+        "title": "Perencanaan Pembangunan Wilayah",
+        "subtitle": "Layanan penyusunan rencana tata ruang, studi kelayakan, masterplan, dan DED untuk menghasilkan rancangan wilayah yang strategis, efisien, dan siap diimplementasikan.",
+        "features": [
+          "Masterplan Kawasan",
+          "Rencana Tata Ruang Wilayah",
+          "Rencana Detail Tata Ruang",
+          "Feasibility Study",
+          "DED"
+        ],
+        "promo": "Membantu merumuskan dokumen tata ruang dan DED yang presisi dan sesuai standar perundang-undangan nasional.",
+        "bestseller": {
+          "label": "Perencanaan Wilayah",
+          "reviews": "Analisis terintegrasi"
+        }
+      },
+      "pengantarData": {
+        "title": "Key Facts: Perencanaan Pembangunan Wilayah",
+        "description": "Penyusunan dokumen perencanaan dilakukan dengan analisis multidimensi guna menyelaraskan aspek fisik wilayah, kelayakan ekonomi, dan kelestarian ekologi.",
+        "facts": [
+          {
+            "title": "Lingkup pekerjaan",
+            "description": "Penyusunan Masterplan Kawasan, RTRW, RDTR, Studi Kelayakan (Feasibility Study), dan Detail Engineering Design (DED)."
+          },
+          {
+            "title": "Output utama",
+            "description": "Buku rencana pembangunan, peta tata ruang terstruktur, analisis kelayakan investasi, dan gambar teknis DED."
+          },
+          {
+            "title": "Pendekatan",
+            "description": "Memadukan aspek teknis tata ruang dengan potensi ekonomi lokal dan keberlanjutan lingkungan."
+          }
+        ],
+        "strengths": [
+          {
+            "title": "Perencanaan Terintegrasi",
+            "description": "Menghubungkan potensi daerah, infrastruktur fisik, dan arah pembangunan masa depan."
+          },
+          {
+            "title": "Visual & Spasial Jelas",
+            "description": "Setiap dokumen rencana didukung dengan visualisasi peta dan layout yang komunikatif."
+          },
+          {
+            "title": "Sesuai Regulasi Nasional",
+            "description": "Hasil perencanaan memenuhi seluruh regulasi tata ruang dan konstruksi yang berlaku di Indonesia."
+          }
+        ]
+      }
+    },
+    {
+      "id": "survei-lahan",
+      "price": "Konsultasi sesuai volume pekerjaan",
+      "backgroundImage": "/assets/surveilahan.jpg",
+      "navigationData": {
+        "links": ["Home", "Layanan", "Survei Lahan"]
+      },
+      "heroData": {
+        "title": "Survei Lahan",
+        "subtitle": "Layanan survei topografi dan pemetaan lapangan presisi tinggi untuk kebutuhan rekayasa sipil, perencanaan kawasan, karakteristik wilayah, dan survei sosial kependudukan.",
+        "features": [
+          "Survei Detail Topografi",
+          "Survei Karakteristik Wilayah",
+          "Survei Sosial Kependudukan"
+        ],
+        "promo": "Kami menyiapkan data lapangan yang rapi dan siap menjadi dasar perencanaan teknis.",
+        "bestseller": {
+          "label": "Topografi & Survei",
+          "reviews": "Data lapangan akurat"
+        }
+      },
+      "pengantarData": {
+        "title": "Key Facts: Survei Lahan",
+        "description": "Survei topografi yang baik menjadi fondasi penting bagi desain teknis, perencanaan infrastruktur, kajian wilayah, dan pengambilan keputusan berbasis kondisi aktual lapangan.",
+        "facts": [
+          {
+            "title": "Lingkup pekerjaan",
+            "description": "Pengukuran topografi, survei karakteristik wilayah, validasi lapangan, dan penyusunan peta dasar."
+          },
+          {
+            "title": "Output utama",
+            "description": "Peta kontur, peta situasi, data elevasi, dokumentasi lapangan, dan laporan survei."
+          },
+          {
+            "title": "Penggunaan",
+            "description": "Mendukung DED, feasibility study, masterplan kawasan, RTRW, RDTR, dan rencana pembangunan wilayah."
+          }
+        ],
+        "strengths": [
+          {
+            "title": "Presisi Teknis",
+            "description": "Pengukuran dilakukan dengan prosedur yang menekankan akurasi dan keterlacakan data."
+          },
+          {
+            "title": "Konteks Wilayah",
+            "description": "Data lapangan dilengkapi interpretasi spasial agar relevan untuk kebutuhan perencanaan."
+          },
+          {
+            "title": "Output Praktis",
+            "description": "Hasil disusun agar mudah dipakai oleh konsultan, pemilik proyek, dan pemangku kepentingan."
+          }
+        ]
+      }
+    },
+    {
+      "id": "penginderaan-jauh",
+      "price": "Konsultasi sesuai luas area & resolusi",
+      "backgroundImage": "/assets/pengindraanjauh.png",
+      "navigationData": {
+        "links": ["Home", "Layanan", "Penginderaan Jauh"]
+      },
+      "heroData": {
+        "title": "Penginderaan Jauh",
+        "subtitle": "Pengolahan citra satelit dan data radar untuk pemantauan wilayah skala luas, klasifikasi tutupan lahan secara berkala, serta analisis perubahan lingkungan.",
+        "features": [
+          "Pengolahan Data Citra Penginderaan Jauh",
+          "Digitasi Tutupan Lahan",
+          "Interpretasi Citra"
+        ],
+        "promo": "Membantu memantau aset wilayah yang luas secara efisien dari citra satelit resolusi tinggi dan sedang.",
+        "bestseller": {
+          "label": "Remote Sensing",
+          "reviews": "Analisis citra satelit akurat"
+        }
+      },
+      "pengantarData": {
+        "title": "Key Facts: Penginderaan Jauh",
+        "description": "Analisis penginderaan jauh memberikan solusi pemantauan area secara berkala (multitemporal) dan mendeteksi perubahan fisik permukaan bumi secara objektif.",
+        "facts": [
+          {
+            "title": "Lingkup pekerjaan",
+            "description": "Akuisisi citra, koreksi radiometrik/geometrik, klasifikasi terbimbing/tidak terbimbing, dan digitasi tutupan lahan."
+          },
+          {
+            "title": "Output utama",
+            "description": "Citra ter-ortorektifikasi, peta tutupan lahan (land cover), data spasial raster/vektor, dan laporan analisis perubahan."
+          },
+          {
+            "title": "Nilai tambah",
+            "description": "Sangat efektif untuk monitoring kehutanan, perkebunan, pemetaan dampak bencana, dan perencanaan pembangunan daerah."
+          }
+        ],
+        "strengths": [
+          {
+            "title": "Skala Luas & Efisien",
+            "description": "Memantau area ribuan hektar secara berkala dengan biaya lapangan minimum."
+          },
+          {
+            "title": "Analisis Multitemporal",
+            "description": "Kemampuan melacak perubahan historis kondisi lahan dari waktu ke waktu."
+          },
+          {
+            "title": "Klasifikasi Akurat",
+            "description": "Menggunakan metode klasifikasi citra modern untuk membedakan objek permukaan bumi secara presisi."
+          }
+        ]
+      }
+    }
+  ]
+}
